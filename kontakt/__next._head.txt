@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[56500,["/propozice-gerkin-next/_next/static/chunks/08y0~3jhslhai.js","/propozice-gerkin-next/_next/static/chunks/0mb~edad_otyc.js"],"ViewportBoundary"]
+3:I[56500,["/propozice-gerkin-next/_next/static/chunks/08y0~3jhslhai.js","/propozice-gerkin-next/_next/static/chunks/0mb~edad_otyc.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"GERKIN s.r.o. — ICT architekti pro podniky a státní správu"}],["$","meta","1",{"name":"description","content":"Strategický ICT partner od roku 2003. ISO 9001, HP Gold, Cisco Select, Fortinet, Microsoft. 24/7 servisní linka. Klienti: ČSOB, ČEZ, ministerstva, ŘSD, DPP."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"TcxiKIobFulJ0-sqeYGVy"}
